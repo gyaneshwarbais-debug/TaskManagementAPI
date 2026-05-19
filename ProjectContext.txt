@@ -1,0 +1,99 @@
+# 🚀 Project: Task Management System (Angular + ASP.NET Core)
+
+## 📌 Objective
+
+Build an enterprise-style full-stack application to learn:
+
+* ASP.NET Core (Web API)
+* Angular (Frontend)
+* Clean Architecture
+* JWT Authentication
+* Real-world development practices
+
+---
+
+## 🏗️ Architecture
+
+Using **Clean Architecture (Layered Structure)**:
+
+TaskManagementSystem
+├── TaskManagement.API (Controllers, Startup)
+├── TaskManagement.Application (Business Logic, Interfaces)
+├── TaskManagement.Domain (Entities)
+├── TaskManagement.Infrastructure (DbContext, EF Core, Repositories)
+
+---
+
+## 🧱 Domain Entities
+
+* User
+* Role
+* Project
+* TaskItem (not Task)
+* Comment
+
+### Relationships:
+
+* User → Role (Many-to-One)
+* Project → Manager (User)
+* Project → Tasks (One-to-Many)
+* Task → Assigned User
+* Task → Comments
+
+---
+
+## 🗄️ Database Approach
+
+* Code First (EF Core)
+* Migrations enabled
+* Database auto-generated from entities
+
+Database Name: TaskManagementDB
+
+---
+
+## ⚙️ Current Status (IMPORTANT)
+
+✅ Solution structure created
+✅ Project references configured
+✅ Domain entities created
+✅ DbContext configured
+✅ SQL Server connection setup
+✅ Migration executed successfully
+✅ Database created via EF Core
+
+---
+
+## 📦 Installed Packages
+
+* Microsoft.EntityFrameworkCore
+* Microsoft.EntityFrameworkCore.SqlServer
+* Microsoft.EntityFrameworkCore.Tools
+* Microsoft.EntityFrameworkCore.Design
+
+---
+
+## ⚠️ Key Decisions
+
+* Using TaskItem instead of Task (to avoid conflict)
+* Using string Status (Pending, In Progress, Completed)
+* Clean Architecture (basic implementation)
+* EF Core Code First approach
+
+---
+
+## 🎯 Next Steps
+
+1. Repository Pattern implementation
+2. Service Layer
+3. DTOs + AutoMapper
+4. JWT Authentication
+5. Angular frontend
+
+---
+
+## 🧠 Learning Goal
+
+* Become enterprise-level developer
+* Prepare for Solution Architect roles
+* Build real-world scalable applications

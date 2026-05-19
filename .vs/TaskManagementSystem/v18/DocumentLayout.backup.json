@@ -1,0 +1,644 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\repositories\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\services\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\dtos\\task\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\dtos\\task\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\dtos\\task\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\dtos\\task\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\entities\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\taskmanagement.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\taskmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\taskmanagement.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\taskmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\taskmanagement.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\taskmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\taskmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\dtos\\auth\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\extensions\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\extensions\\middlewareextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.application\\interfaces\\security\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F65A775-F841-4FF9-83ED-EE6960CAE931}|TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:taskmanagement.application\\interfaces\\security\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\entities\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.infrastructure\\migrations\\20260408073116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39A20EA9-00B7-4E83-BCBD-0BF95CAE32D9}|TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj|solutionrelative:taskmanagement.infrastructure\\migrations\\20260408073116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.api\\type_load_errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AD83FB7A-BF68-4675-9D56-C1DA0B0613A6}|TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:taskmanagement.api\\type_load_errors.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|c:\\gyan\\application\\taskmanagmentproject\\backend\\taskmanagementsystem\\taskmanagement.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C26A79D-3EA2-4E30-B096-3B9C84786D3F}|TaskManagement.Domain\\TaskManagement.Domain.csproj|solutionrelative:taskmanagement.domain\\entities\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Services\\TaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Services\\TaskService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Services\\TaskService.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Services\\TaskService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:05:03.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:32:28.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\Repositories\\ITaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:31:17.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Task\\TaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\DTOs\\Task\\TaskDto.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Task\\TaskDto.cs",
+              "RelativeToolTip": "TaskManagement.Application\\DTOs\\Task\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:00:28.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Task\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\DTOs\\Task\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Task\\CreateTaskDto.cs",
+              "RelativeToolTip": "TaskManagement.Application\\DTOs\\Task\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:59:46.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskManagement.API.csproj",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\TaskManagement.API.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.API\\TaskManagement.API.csproj",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\TaskManagement.API.csproj",
+              "RelativeToolTip": "TaskManagement.API\\TaskManagement.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T17:45:14.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Program.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Program.cs",
+              "RelativeToolTip": "TaskManagement.API\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Services\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\Services\\ITaskService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Services\\ITaskService.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\Services\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:02:42.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskManagement.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:11:29.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskManagement.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\TaskManagement.Infrastructure.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-30T17:45:14.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:44:06.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TaskManagement.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:13.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TaskManagement.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T09:38:26.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\Entities\\TaskItem.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\TaskItem.cs",
+              "RelativeToolTip": "TaskManagement.Domain\\Entities\\TaskItem.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TaskManagement.Application.csproj",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\TaskManagement.Application.csproj",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "RelativeToolTip": "TaskManagement.Application\\TaskManagement.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T19:50:56.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TaskManagement.Domain.csproj",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\TaskManagement.Domain.csproj",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\TaskManagement.Domain.csproj",
+              "RelativeToolTip": "TaskManagement.Domain\\TaskManagement.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T19:51:05.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "RelativeToolTip": "TaskManagement.Application\\DTOs\\Auth\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:41:32.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "TaskManagement.Application\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:42:31.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnauthorizedException.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Exceptions\\UnauthorizedException.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Exceptions\\UnauthorizedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:12:45.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:13:48.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "TaskManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:16:36.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MiddlewareExtensions.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Extensions\\MiddlewareExtensions.cs",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Extensions\\MiddlewareExtensions.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Extensions\\MiddlewareExtensions.cs",
+              "RelativeToolTip": "TaskManagement.API\\Extensions\\MiddlewareExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T18:22:17.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:53:41.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Services\\JwtService.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Services\\JwtService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:33:04.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T10:00:23.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\appsettings.json",
+              "RelativeToolTip": "TaskManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T17:45:14.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T09:56:29.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Security\\IJwtService.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Application\\Interfaces\\Security\\IJwtService.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Application\\Interfaces\\Security\\IJwtService.cs",
+              "RelativeToolTip": "TaskManagement.Application\\Interfaces\\Security\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:54:56.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Project.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\Entities\\Project.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Project.cs",
+              "RelativeToolTip": "TaskManagement.Domain\\Entities\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "TaskManagement.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Comment.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\Entities\\Comment.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Comment.cs",
+              "RelativeToolTip": "TaskManagement.Domain\\Entities\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Domain\\Entities\\Role.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "TaskManagement.Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TaskManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TaskManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-30T17:45:14.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260408073116_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Migrations\\20260408073116_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Infrastructure\\Migrations\\20260408073116_InitialCreate.cs",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.Infrastructure\\Migrations\\20260408073116_InitialCreate.cs",
+              "RelativeToolTip": "TaskManagement.Infrastructure\\Migrations\\20260408073116_InitialCreate.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T17:45:14.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "type_load_errors.txt",
+              "DocumentMoniker": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\type_load_errors.txt",
+              "RelativeDocumentMoniker": "TaskManagement.API\\type_load_errors.txt",
+              "ToolTip": "C:\\Gyan\\Application\\TaskManagmentProject\\backend\\TaskManagementSystem\\TaskManagement.API\\type_load_errors.txt",
+              "RelativeToolTip": "TaskManagement.API\\type_load_errors.txt",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAcwKEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-30T17:45:14.204Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+[2026-04-29T07:30:19.4869920Z] ReflectionTypeLoadException during MapControllers
+LoaderException[0]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Any.IOpenApiAny' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[1]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiDiscriminator' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[2]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiExternalDocs' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[3]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiReference' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[4]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiSchema' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[5]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiTag' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[6]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiXml' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[7]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiDocument' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[8]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiPathItem' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[9]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiRequestBody' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[10]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiRequestBody' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[11]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiDocument' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[12]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiPaths' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[13]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiOperation' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[14]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OperationType' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[15]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiParameter' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[16]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiRequestBody' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[17]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiResponse' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[18]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiResponses' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[19]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiSchema' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+LoaderException[20]: System.TypeLoadException: Could not load type 'Microsoft.OpenApi.Models.OpenApiDocument' from assembly 'Microsoft.OpenApi, Version=2.4.1.0, Culture=neutral, PublicKeyToken=3f5743946376f042'.
+Type[0]: <>f__AnonymousDelegate0`3
+Type[1]: ApiDescriptionExtensions
+Type[2]: OpenApiJsonSchema
+Type[3]: OpenApiSchemaKeywords
+Type[4]: System.Runtime.CompilerServices.TypeHelper
+Type[5]: System.Runtime.CompilerServices.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__InterceptsLocationAttribute
+Type[6]: Microsoft.Extensions.Internal.AwaitableInfo
+Type[7]: Microsoft.Extensions.Internal.CoercedAwaitableInfo
+Type[8]: Microsoft.Extensions.Internal.ObjectMethodExecutor
+Type[9]: Microsoft.Extensions.Internal.ObjectMethodExecutorAwaitable
+Type[10]: Microsoft.Extensions.Internal.ObjectMethodExecutorFSharpSupport
+Type[11]: Microsoft.Extensions.Internal.TypeNameHelper
+Type[12]: Microsoft.Extensions.ApiDescriptions.IDocumentProvider
+Type[13]: Microsoft.Extensions.ApiDescriptions.OpenApiDocumentProvider
+Type[14]: Microsoft.Extensions.DependencyInjection.OpenApiServiceCollectionExtensions
+Type[15]: Microsoft.AspNetCore.Internal.Utf8BufferTextWriter
+Type[16]: Microsoft.AspNetCore.Internal.MemoryBufferWriter
+Type[17]: Microsoft.AspNetCore.Http.PropertyAsParameterInfo
+Type[18]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache
+Type[19]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore
+Type[20]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedMetadataConstants
+Type[21]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__ParameterBindingMetadata
+Type[22]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__LogOrThrowExceptionHelper
+Type[23]: Microsoft.AspNetCore.Builder.OpenApiEndpointConventionBuilderExtensions
+Type[24]: Microsoft.AspNetCore.Builder.OpenApiEndpointRouteBuilderExtensions
+Type[25]: Microsoft.AspNetCore.OpenApi.ComparerHelpers
+Type[26]: Microsoft.AspNetCore.OpenApi.JsonNodeSchemaExtensions
+Type[27]: Microsoft.AspNetCore.OpenApi.JsonTypeInfoExtensions
+Type[28]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaExtensions
+Type[29]: Microsoft.AspNetCore.OpenApi.OpenApiJsonSchemaContext
+Type[30]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaJsonOptions
+Type[31]: Microsoft.AspNetCore.OpenApi.NamedService`1
+Type[32]: Microsoft.AspNetCore.OpenApi.OpenApiConstants
+Type[33]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService
+Type[34]: Microsoft.AspNetCore.OpenApi.OpenApiGenerator
+Type[35]: Microsoft.AspNetCore.OpenApi.OpenApiOptions
+Type[36]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaKey
+Type[37]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaService
+Type[38]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaStore
+Type[39]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiDocumentTransformer
+Type[40]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiOperationTransformer
+Type[41]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiSchemaTransformer
+Type[42]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaReferenceTransformer
+Type[43]: Microsoft.AspNetCore.OpenApi.IOpenApiDocumentTransformer
+Type[44]: Microsoft.AspNetCore.OpenApi.IOpenApiOperationTransformer
+Type[45]: Microsoft.AspNetCore.OpenApi.IOpenApiSchemaTransformer
+Type[46]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentTransformerContext
+Type[47]: Microsoft.AspNetCore.OpenApi.OpenApiOperationTransformerContext
+Type[48]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaTransformerContext
+Type[49]: Microsoft.AspNetCore.OpenApi.TypeBasedOpenApiDocumentTransformer
+Type[50]: Microsoft.AspNetCore.OpenApi.TypeBasedOpenApiOperationTransformer
+Type[51]: Microsoft.AspNetCore.OpenApi.TypeBasedOpenApiSchemaTransformer
+Type[52]: Microsoft.AspNetCore.OpenApi.TypeBasedTransformerExtensions
+Type[53]: <PrivateImplementationDetails>
+Type[54]: ApiDescriptionExtensions+<>c
+Type[55]: OpenApiJsonSchema+JsonConverter
+Type[56]: OpenApiJsonSchema+<>c
+Type[57]: Microsoft.Extensions.Internal.ObjectMethodExecutor+MethodExecutorAsync
+Type[58]: Microsoft.Extensions.Internal.ObjectMethodExecutor+MethodExecutor
+Type[59]: Microsoft.Extensions.Internal.ObjectMethodExecutor+VoidMethodExecutor
+Type[60]: Microsoft.Extensions.Internal.ObjectMethodExecutor+<>c
+Type[61]: Microsoft.Extensions.Internal.ObjectMethodExecutor+<>c__DisplayClass36_0
+Type[62]: Microsoft.Extensions.Internal.ObjectMethodExecutor+<>c__DisplayClass49_0
+Type[63]: Microsoft.Extensions.Internal.ObjectMethodExecutorAwaitable+Awaiter
+Type[64]: Microsoft.Extensions.Internal.ObjectMethodExecutorFSharpSupport+<>c
+Type[65]: Microsoft.Extensions.Internal.ObjectMethodExecutorFSharpSupport+<ConvertValueTaskOfTToValueTask>d__16`1
+Type[66]: Microsoft.Extensions.Internal.TypeNameHelper+DisplayNameOptions
+Type[67]: Microsoft.Extensions.ApiDescriptions.OpenApiDocumentProvider+<>c
+Type[68]: Microsoft.Extensions.ApiDescriptions.OpenApiDocumentProvider+<GenerateAsync>d__2
+Type[69]: Microsoft.Extensions.DependencyInjection.OpenApiServiceCollectionExtensions+<>c
+Type[70]: Microsoft.Extensions.DependencyInjection.OpenApiServiceCollectionExtensions+<>c__DisplayClass1_0
+Type[71]: Microsoft.AspNetCore.Internal.MemoryBufferWriter+WrittenBuffers
+Type[72]: Microsoft.AspNetCore.Internal.MemoryBufferWriter+CompletedBuffer
+Type[73]: Microsoft.AspNetCore.Internal.MemoryBufferWriter+<CopyToSlowAsync>d__28
+Type[74]: Microsoft.AspNetCore.Http.PropertyAsParameterInfo+<>c
+Type[75]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+SharedExpressions
+Type[76]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+ParameterLookupKey
+Type[77]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+ConstructorParameter
+Type[78]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<<ConvertValueTask>g__ConvertAwaited|30_0>d`1
+Type[79]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<<ConvertValueTaskOfNullableResult>g__ConvertAwaited|31_0>d`1
+Type[80]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>O
+Type[81]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c
+Type[82]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c__DisplayClass18_0
+Type[83]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c__DisplayClass18_1
+Type[84]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c__DisplayClass19_0
+Type[85]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c__DisplayClass25_0
+Type[86]: Microsoft.AspNetCore.Http.ParameterBindingMethodCache+<>c__DisplayClass26_0
+Type[87]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c
+Type[88]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c__DisplayClass10_0
+Type[89]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c__DisplayClass2_0
+Type[90]: Microsoft.AspNetCore.Builder.OpenApiEndpointConventionBuilderExtensions+<>c__1`1
+Type[91]: Microsoft.AspNetCore.Builder.OpenApiEndpointConventionBuilderExtensions+<>c__DisplayClass2_0`1
+Type[92]: Microsoft.AspNetCore.Builder.OpenApiEndpointRouteBuilderExtensions+<>c__DisplayClass0_0
+Type[93]: Microsoft.AspNetCore.OpenApi.JsonNodeSchemaExtensions+<>c__DisplayClass8_0
+Type[94]: Microsoft.AspNetCore.OpenApi.JsonTypeInfoExtensions+<>c__DisplayClass2_0
+Type[95]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaExtensions+<>c
+Type[96]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService+<>c
+Type[97]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService+<>c__DisplayClass33_0
+Type[98]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService+<>c__DisplayClass35_0
+Type[99]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService+<ApplyTransformersAsync>d__13
+Type[100]: Microsoft.AspNetCore.OpenApi.OpenApiDocumentService+<FinalizeTransformers>d__15
+Type[101]: Microsoft.AspNetCore.OpenApi.OpenApiGenerator+<>c
+Type[102]: Microsoft.AspNetCore.OpenApi.OpenApiOptions+<>O
+Type[103]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaService+<>c
+Type[104]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaService+<>c__DisplayClass0_0
+Type[105]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaService+<ApplySchemaTransformersAsync>d__7
+Type[106]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaService+<InnerApplySchemaTransformersAsync>d__8
+Type[107]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiDocumentTransformer+<<TransformAsync>b__4_0>d
+Type[108]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiDocumentTransformer+<TransformAsync>d__4
+Type[109]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiOperationTransformer+<TransformAsync>d__2
+Type[110]: Microsoft.AspNetCore.OpenApi.DelegateOpenApiSchemaTransformer+<TransformAsync>d__2
+Type[111]: Microsoft.AspNetCore.OpenApi.OpenApiSchemaReferenceTransformer+<>c
+Type[112]: Microsoft.AspNetCore.OpenApi.TypeBasedOpenApiDocumentTransformer+<TransformAsync>d__3
+Type[113]: Microsoft.AspNetCore.OpenApi.TypeBasedTransformerExtensions+<FinalizeTransformer>d__0`1
+Type[114]: <PrivateImplementationDetails>+__StaticArrayInitTypeSize=32
+Type[115]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c__DisplayClass2_0+<<MapGet0>b__4>d
+Type[116]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c__DisplayClass2_0+<<MapGet0>g__RequestHandlerFiltered|6>d
+Type[117]: Microsoft.AspNetCore.Http.Generated.<GeneratedRouteBuilderExtensions_g>F56B68D2B55B5B7B373BA2E4796D897848BC0F04A969B1AF6260183E8B9E0BAF2__GeneratedRouteBuilderExtensionsCore+<>c__DisplayClass2_0+<<MapGet0>g__RequestHandler|5>d
+Type[118]: <null>
+Type[119]: <null>
+Type[120]: <null>
+Type[121]: <null>
+Type[122]: <null>
+Type[123]: <null>
+Type[124]: <null>
+Type[125]: <null>
+Type[126]: <null>
+Type[127]: <null>
+Type[128]: <null>
+Type[129]: <null>
+Type[130]: <null>
+Type[131]: <null>
+Type[132]: <null>
+Type[133]: <null>
+Type[134]: <null>
+Type[135]: <null>
+Type[136]: <null>
+Type[137]: <null>
+Type[138]: <null>
